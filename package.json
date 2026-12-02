@@ -1,7 +1,7 @@
 {
   "name": "specmatic",
-  "version": "2.57.0",
-  "specmaticVersion": "2.57.0",
+  "version": "2.58.0",
+  "specmaticVersion": "2.58.0",
   "description": "Node wrapper for Specmatic",
   "main": "dist/index.js",
   "scripts": {
